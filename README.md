@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SapphrieMoon&color=0ea5e9&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=SaphirMoon&color=0ea5e9&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </p>
 
 ---
@@ -58,7 +58,7 @@
   - Deployed an isolated runtime environment using **Docker Compose** to align development and production environments.
   - Managed large-scale data storage (Data Warehouse) in **BigQuery**, optimizing SQL queries using Partitioning and Clustering to cut costs.
   - Designed interactive analytics dashboards in **Looker Studio** to visualize user behavior and operational KPIs.
-- **Repository**: [👉 View Project Details](https://github.com/SapphrieMoon/[your-data-pipeline-repo])
+- **Repository**: [👉 View Project Details](https://github.com/SaphirMoon/[your-data-pipeline-repo])
 
 #### 2. ⚡ Modern Frontend Dashboard (Next.js & Shadcn UI)
 > Real-time admin dashboard designed for optimal user experience and complex state management.
@@ -68,7 +68,7 @@
   - Used **TanStack Table** to build high-performance data grids with multi-column sorting, filtering, and pagination.
   - Controlled server state caching, auto-refetching, and optimistic updates via **TanStack Query**.
   - Styled with a sleek responsive layout using **Shadcn UI** custom components and **Tailwind CSS**.
-- **Repository**: [👉 View Project Details](https://github.com/SapphrieMoon/[your-frontend-dashboard-repo])
+- **Repository**: [👉 View Project Details](https://github.com/SaphirMoon/[your-frontend-dashboard-repo])
 
 #### 3. ⚙️ Enterprise Backend Service (.NET / Java)
 > Reliable, highly secure RESTful API serving as the backend foundation for cross-platform apps.
@@ -78,7 +78,7 @@
   - Implemented the **Repository Pattern** and **Unit of Work** for easy transaction management and testability.
   - Enforced secure authentication and role-based authorization using **JWT Tokens**.
   - Documented endpoints automatically via Swagger/OpenAPI for easy frontend integration.
-- **Repository**: [👉 View Project Details](https://github.com/SapphrieMoon/[your-backend-api-repo])
+- **Repository**: [👉 View Project Details](https://github.com/SaphirMoon/[your-backend-api-repo])
 
 ---
 -->
@@ -86,12 +86,12 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SapphrieMoon&show_icons=true&theme=tokyonight&locale=en" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SapphrieMoon&layout=compact&theme=tokyonight&locale=en" alt="Top Languages" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SaphirMoon&show_icons=true&theme=tokyonight&locale=en" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaphirMoon&layout=compact&theme=tokyonight&locale=en" alt="Top Languages" height="150" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SapphrieMoon&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SaphirMoon&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 
